@@ -1845,6 +1845,11 @@
       "name": "Well-Built Campfire",
       "release": "2026-11-11T09:07:00.000Z"
     },
+    "nft_h26_candycane": {
+      "first_seen_at": "2026-12-03T10:33:35.371171Z",
+      "name": "Candy Cane",
+      "release": "2026-12-02T09:44:00.000Z"
+    },
     "nft_h26_cardchair": {
       "name": "Card Game Chair",
       "release": "2026-08-12T08:20:02.983Z"
@@ -1968,6 +1973,11 @@
       "name": "Movie Chair",
       "release": "2026-03-25T09:40:02.184Z"
     },
+    "nft_h26_nutbowl": {
+      "first_seen_at": "2026-12-03T10:33:35.371171Z",
+      "name": "Festive Nut Bowl",
+      "release": "2026-12-02T09:44:00.000Z"
+    },
     "nft_h26_pillowssofa": {
       "name": "Pillow Sofa",
       "release": "2026-02-25T09:10:52.894Z"
@@ -2043,8 +2053,8 @@
       "release": "2024-11-06T10:00:16.485Z"
     }
   },
-  "last_api_sha256": "709725c2150e4025c9c42266039c7a2e81020a1d232517ed340842a446b61aea",
-  "last_successful_check": "2026-11-25T14:46:57.288870Z",
+  "last_api_sha256": "d715424b3d85760c7f175287b757ea8fc1039059097f5600ba5d06a571baa380",
+  "last_successful_check": "2026-12-03T10:34:25.116547Z",
   "schema_version": 2,
   "source_url": "https://collectibles.habbo.com/api/shop/items/?walletAddress="
 }
