@@ -1940,6 +1940,11 @@
       "name": "Habbo Action Figure Box",
       "release": "2026-03-18T09:45:03.061Z"
     },
+    "nft_h26_iceskaterack": {
+      "first_seen_at": "2026-12-09T18:00:31.717794Z",
+      "name": "Ice Skate Rack",
+      "release": "2026-12-09T11:09:00.000Z"
+    },
     "nft_h26_ingredientshelf": {
       "first_seen_at": "2026-10-14T15:18:12.698284Z",
       "name": "Spell Ingredient Shelf",
@@ -2053,8 +2058,8 @@
       "release": "2024-11-06T10:00:16.485Z"
     }
   },
-  "last_api_sha256": "d715424b3d85760c7f175287b757ea8fc1039059097f5600ba5d06a571baa380",
-  "last_successful_check": "2026-12-03T10:34:25.116547Z",
+  "last_api_sha256": "3a182b1e3377c67fbdf76edde7c0774b1e39e1b6c99c94d469482ff5f8daf09b",
+  "last_successful_check": "2026-12-09T18:00:37.800092Z",
   "schema_version": 2,
   "source_url": "https://collectibles.habbo.com/api/shop/items/?walletAddress="
 }
