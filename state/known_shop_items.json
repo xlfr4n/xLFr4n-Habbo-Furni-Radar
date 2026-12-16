@@ -82,6 +82,11 @@
       "name": "Modern Witch's Cape",
       "release": "2026-10-07T09:28:00.000Z"
     },
+    "clothing_nft26_penguinheadband": {
+      "first_seen_at": "2026-12-16T17:04:12.286704Z",
+      "name": "Penguin Headband",
+      "release": "2026-12-16T08:48:00.000Z"
+    },
     "clothing_nft26_tacticalvest": {
       "first_seen_at": "2026-11-04T15:41:45.876971Z",
       "name": "Tactical Vest",
@@ -2058,8 +2063,8 @@
       "release": "2024-11-06T10:00:16.485Z"
     }
   },
-  "last_api_sha256": "3a182b1e3377c67fbdf76edde7c0774b1e39e1b6c99c94d469482ff5f8daf09b",
-  "last_successful_check": "2026-12-09T18:00:37.800092Z",
+  "last_api_sha256": "a242bbbe69d7d19561f0fe468f1f8c53c558460b47589964691a261ccce44844",
+  "last_successful_check": "2026-12-16T17:04:14.860218Z",
   "schema_version": 2,
   "source_url": "https://collectibles.habbo.com/api/shop/items/?walletAddress="
 }
