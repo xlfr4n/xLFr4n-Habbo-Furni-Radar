@@ -87,6 +87,11 @@
       "name": "Penguin Headband",
       "release": "2026-12-16T08:48:00.000Z"
     },
+    "clothing_nft26_polarbearhat": {
+      "first_seen_at": "2026-12-23T15:17:56.427653Z",
+      "name": "Floppy Polar Bear Hat",
+      "release": "2026-12-23T10:17:00.000Z"
+    },
     "clothing_nft26_tacticalvest": {
       "first_seen_at": "2026-11-04T15:41:45.876971Z",
       "name": "Tactical Vest",
@@ -2063,8 +2068,8 @@
       "release": "2024-11-06T10:00:16.485Z"
     }
   },
-  "last_api_sha256": "a242bbbe69d7d19561f0fe468f1f8c53c558460b47589964691a261ccce44844",
-  "last_successful_check": "2026-12-16T17:04:14.860218Z",
+  "last_api_sha256": "f6f94e28377af0445f945ca17f173a72323cd1942577a78ecb8c8eb2912605f9",
+  "last_successful_check": "2026-12-23T15:18:06.729186Z",
   "schema_version": 2,
   "source_url": "https://collectibles.habbo.com/api/shop/items/?walletAddress="
 }
