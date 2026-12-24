@@ -1,19 +1,20 @@
 # NOTICE — Atribuciones y materiales de terceros
-
-Este documento complementa `LICENSE`. El aviso propietario solo cubre los materiales originales de este repositorio cuya titularidad corresponda a Francisco Calderón (xLFr4n). No sustituye ni modifica las licencias de terceros.
-
 ## ESPAÑOL
 
-- **Código y recursos de terceros:** las dependencias, paquetes, herramientas, servicios, APIs, tipografías, iconos, marcas, imágenes y demás recursos externos conservan sus licencias y condiciones originales. Consulta sus avisos y documentación antes de redistribuirlos o utilizarlos.
-- **Marcas y contenidos externos:** la aparición de nombres, marcas o referencias de terceros no implica afiliación, patrocinio ni transferencia de derechos.
-- **Contribuciones:** este aviso no afirma que xLFr4n sea titular de aportaciones que pertenezcan a terceros.
+Este archivo complementa `LICENSE`. La reserva propietaria de xLFr4n solo comprende materiales originales cuyos derechos pertenezcan legalmente a Francisco Calderón. No concede derechos sobre componentes de terceros ni modifica sus licencias.
 
-Este proyecto consulta servicios y fuentes públicas relacionadas con Habbo Collectibles. Los datos, artwork, imágenes, marcas, nombres y otros contenidos de Habbo o de los servicios consultados no se convierten en propiedad de xLFr4n por aparecer en este repositorio o en sus resultados. Conservan los derechos y condiciones de sus respectivos titulares y proveedores. El código original de automatización y documentación creado por xLFr4n queda sujeto a `LICENSE`.
+El inventario específico de este repositorio se encuentra en [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Los avisos y licencias originales de cada dependencia prevalecen para el componente correspondiente.
+
+El inventario se preparó a partir de manifiestos, lockfiles, fuentes y workflows presentes en la rama `main` en la fecha indicada en `THIRD_PARTY_NOTICES.md`. La ausencia de una entrada no demuestra titularidad ni ausencia de restricciones.
 
 ## ENGLISH
 
-- **Third-party code and assets:** dependencies, packages, tools, services, APIs, fonts, icons, trademarks, images and other external assets remain subject to their original licenses and terms. Check their notices and documentation before redistribution or use.
-- **External trademarks and content:** the appearance of third-party names, marks or references does not imply affiliation, sponsorship or transfer of rights.
-- **Contributions:** this notice does not claim that xLFr4n owns contributions belonging to third parties.
+This file supplements `LICENSE`. The xLFr4n proprietary reservation covers only original materials whose rights are legally owned by Francisco Calderón. It grants no rights over third-party components and does not modify their licenses.
 
-This project queries public services and sources related to Habbo Collectibles. Data, artwork, images, trademarks, names and other content belonging to Habbo or queried services do not become xLFr4n's property by appearing in this repository or its outputs. They remain subject to their respective owners' and providers' rights and terms. Original automation code and documentation created by xLFr4n are subject to `LICENSE`.
+The repository-specific inventory is in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Original notices and licenses for each dependency prevail for the relevant component.
+
+The inventory was prepared from manifests, lockfiles, source files and workflows present on the `main` branch on the date stated in `THIRD_PARTY_NOTICES.md`. Absence of an entry does not establish ownership or absence of restrictions.
+
+---
+**xLFr4n — Francisco Calderón**  
+Permission requests: xlfr4n@proton.me · https://xlfr4n.github.io
