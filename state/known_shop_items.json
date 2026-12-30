@@ -92,10 +92,20 @@
       "name": "Floppy Polar Bear Hat",
       "release": "2026-12-23T10:17:00.000Z"
     },
+    "clothing_nft26_snowcoat": {
+      "first_seen_at": "2026-12-30T17:13:01.810105Z",
+      "name": "Snowstorm Coat",
+      "release": "2026-12-30T10:11:00.000Z"
+    },
     "clothing_nft26_tacticalvest": {
       "first_seen_at": "2026-11-04T15:41:45.876971Z",
       "name": "Tactical Vest",
       "release": "2026-11-04T10:51:00.000Z"
+    },
+    "clothing_nft27_nynecklace": {
+      "first_seen_at": "2026-12-30T17:13:01.810105Z",
+      "name": "2027 New Year Necklace",
+      "release": "2026-12-30T10:11:00.000Z"
     },
     "clothing_nftakaiakuma": {
       "name": "Akai Akuma Hair",
@@ -2068,8 +2078,8 @@
       "release": "2024-11-06T10:00:16.485Z"
     }
   },
-  "last_api_sha256": "f6f94e28377af0445f945ca17f173a72323cd1942577a78ecb8c8eb2912605f9",
-  "last_successful_check": "2026-12-23T15:18:06.729186Z",
+  "last_api_sha256": "efbf4ccade7728c9562e5a4efcc65cccb9c35348631cf0982de0d8fc1bb06d96",
+  "last_successful_check": "2026-12-30T17:13:09.913079Z",
   "schema_version": 2,
   "source_url": "https://collectibles.habbo.com/api/shop/items/?walletAddress="
 }
